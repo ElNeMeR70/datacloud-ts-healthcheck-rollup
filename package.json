@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/datacloud-ts-healthcheck-rollup",
+  "version": "1.0.0",
+  "description": "Aggregates dependency health probes (`db`, `redis`, `queue`) into overall status (`200`/`503`).",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
